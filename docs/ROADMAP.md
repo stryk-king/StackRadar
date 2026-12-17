@@ -1,33 +1,25 @@
 # StackRadar roadmap
 
-## Current MVP
-- Static bilingual directory (Portuguese and English)
-- Search across product name, category, description, and use case
-- Category filters
-- Official-site links
-- Session-only favorites
-- Affiliate transparency notice
+## Live MVP
+- Bilingual responsive directory (PT/EN).
+- 20 starter listings in four categories.
+- Search, category filters and browser-persisted favorites.
+- Official vendor destinations.
+- Affiliate disclosure that accurately states there are no current affiliate relationships.
 
-## Next priorities
-1. Verify and expand listings using official product documentation.
-2. Add structured product detail pages with sources and last-checked dates.
-3. Add comparison tables using consistent criteria.
-4. Add persistent favorites only after a privacy-conscious storage decision.
-5. Add analytics only with a clear privacy notice and a free, suitable option.
-6. Apply to affiliate programs only after the directory has useful original content and meets each program's rules.
+## Next work
+1. Choose an initial audience (for example, freelancers, small businesses or product teams).
+2. Research each tool using official documentation and record sources and last-reviewed dates.
+3. Build comparison pages around consistent use cases and verifiable criteria.
+4. Add accessibility testing with keyboard and screen-reader checks.
+5. Publish privacy, editorial corrections and contact pages.
+6. Apply to affiliate programs only after useful original content exists and program rules are met.
 
-## Not yet implemented
-- User accounts
-- Server-side search
-- Product submissions
-- Verified pricing database
-- Affiliate tracking
-- Analytics
-- Sponsored placements
+## Not implemented
+- Independently verified pricing or feature database.
+- Product comparison engine, accounts or cloud-synced favorites.
+- Affiliate tracking, sponsored placements, analytics or revenue.
+- Editorial review automation.
 
-## Launch criteria
-- Every listing has an official destination and reviewed description.
-- No unverified pricing or review claims.
-- Mobile accessibility and keyboard navigation checked.
-- Privacy and affiliate disclosures reviewed.
-- Hosting deployment verified with a live URL.
+## Release gate
+No price, review, rating, ranking, performance, security or savings claim should be published without a dated, traceable source and a review process.
