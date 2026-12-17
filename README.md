@@ -1,27 +1,39 @@
 # StackRadar
 
-A bilingual discovery and comparison directory for digital tools and software.
+A bilingual discovery directory for digital tools and software.
 
-## MVP status
+## Live MVP
 
-The current MVP is a static, responsive directory with search, category filters, official-site links, session-only favorites, Portuguese/English interface toggle, and an affiliate transparency notice.
+- Responsive static directory in Portuguese and English.
+- 20 starter listings across Productivity, Design, Marketing and Development.
+- Search across tool name, category, description and use case.
+- Category filters and favorites persisted in the current browser.
+- Direct links to official product websites.
+- Affiliate transparency notice; no affiliate relationship is claimed.
+
+## Editorial integrity
+
+This is a discovery directory, not an independently audited ranking or review publication. Descriptions are concise category-level summaries. Prices, plan limits, availability and features change; check each vendor's official website before making a decision. No ratings, rankings, savings claims or affiliate commissions are represented as verified.
 
 ## Run locally
 
 Open `index.html` in a browser or serve this folder with any static web server.
 
-## Content and monetization
+## Deployment and quality
 
-The initial catalog is editorial starter content, not a paid ranking. Tool details and pricing can change; verify them on official vendor sites. No affiliate partnership or commission is currently claimed. Add affiliate links only after vendor approval and clear disclosure.
+Cloudflare Pages hosts the static site. GitHub Actions checks required HTML metadata, duplicate IDs, external-link safety and inline JavaScript syntax.
 
-## Deployment
+## Not yet implemented
 
-GitHub Actions performs static-file sanity checks. Production hosting, domain, analytics, and affiliate programs are not configured.
+- Detailed, independently researched comparison pages and dated feature/pricing snapshots.
+- User accounts, cross-device favorites or user submissions.
+- Affiliate links, paid placements, analytics or revenue.
+- Editorial review cadence and a public correction process.
 
-## Roadmap
+## Launch priorities
 
-1. Validate audience and high-intent categories.
-2. Add detailed comparison pages with dated, sourced criteria.
-3. Add editorial workflow and freshness checks.
-4. Add approved affiliate links and disclosures.
-5. Add privacy-conscious analytics only when justified.
+1. Interview target users and select a focused audience.
+2. Research and source each comparison claim from official vendor documentation.
+3. Publish original decision guides, not just directory listings.
+4. Add affiliate links only after acceptance by each program and clear disclosures.
+5. Add privacy-conscious analytics only after a privacy review.
