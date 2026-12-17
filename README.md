@@ -1,26 +1,27 @@
 # StackRadar
 
-A bilingual directory for discovering, comparing, and choosing digital tools and software.
+A bilingual discovery and comparison directory for digital tools and software.
 
-## Product direction
+## MVP status
 
-- Help individuals and small teams find tools by category and use case.
-- Present concise comparisons, practical recommendations, and clear product details.
-- Support Portuguese and English, with BRL and USD display where relevant.
-- Build toward affiliate monetization only after links and disclosures are verified.
+The current MVP is a static, responsive directory with search, category filters, official-site links, session-only favorites, Portuguese/English interface toggle, and an affiliate transparency notice.
 
-## Current status
+## Run locally
 
-Early-stage project. No production deployment, verified affiliate partnerships, or revenue is claimed.
+Open `index.html` in a browser or serve this folder with any static web server.
 
-## Planned foundation
+## Content and monetization
 
-- Responsive, accessible interface
-- Search and category filters
-- Tool detail pages and comparison criteria
-- Language selection (PT/EN)
-- Transparent affiliate disclosures
+The initial catalog is editorial starter content, not a paid ranking. Tool details and pricing can change; verify them on official vendor sites. No affiliate partnership or commission is currently claimed. Add affiliate links only after vendor approval and clear disclosure.
 
-## Development principles
+## Deployment
 
-Keep the initial infrastructure inexpensive, validate demand before adding paid services, and verify every product claim and affiliate destination before publication.
+GitHub Actions performs static-file sanity checks. Production hosting, domain, analytics, and affiliate programs are not configured.
+
+## Roadmap
+
+1. Validate audience and high-intent categories.
+2. Add detailed comparison pages with dated, sourced criteria.
+3. Add editorial workflow and freshness checks.
+4. Add approved affiliate links and disclosures.
+5. Add privacy-conscious analytics only when justified.
